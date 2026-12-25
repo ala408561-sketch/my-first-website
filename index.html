@@ -1,0 +1,87 @@
+<!DOCTYPE html>  <html lang="ar" dir="rtl">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>اتصل بنا</title>  <style>  
+    body {  
+        background-color: #eeeeee;  
+        font-family: Arial, sans-serif;  
+    }  
+
+    h2 {  
+        color: darkred;  
+        text-align: right;  
+    }  
+
+    fieldset {  
+        background-color: #f5f5f5;  
+        border: 2px solid #999;  
+        padding: 20px;  
+        min-height: 300px;  
+    }  
+
+    .form {  
+        width: 220px;  
+        margin-right: 0;  
+        margin-left: 0;  
+    }  
+
+    label {  
+        display: block;  
+        margin-top: 10px;  
+    }  
+
+    input, textarea {  
+        width: 100%;  
+        padding: 7px;  
+        box-sizing: border-box;  
+    }  
+
+    button {  
+        margin-top: 10px;  
+        padding: 6px 15px;  
+    }  
+</style>
+
+</head>  <body>  <h2>اتصل بنا</h2>  
+
+<fieldset>  
+    <legend>اتصل بنا</legend>  
+
+    <div class="form">  
+
+        <form id="contactForm">  
+
+            <label>اسم المستخدم</label>  
+            <input type="text" placeholder="اسم المستخدم">  
+
+            <label>كلمة المرور (للتجربة فقط)</label>  
+            <input type="password" placeholder="كلمة المرور">  
+
+            <label>البريد الإلكتروني</label>  
+            <input type="email" placeholder="البريد الإلكتروني">  
+
+            <label>الجنس</label>  
+            <input type="radio" name="gender" value="ذكر"> ذكر  
+            <input type="radio" name="gender" value="أنثى"> أنثى  
+
+            <label>الرسالة</label>  
+            <textarea rows="3" placeholder="اكتب رسالتك"></textarea>  
+
+            <button type="submit">إرسال</button>  
+
+        </form>  
+
+    </div>  
+</fieldset>  
+
+<script>  
+    document.getElementById("contactForm")  
+    .addEventListener("submit", function(event) {  
+        event.preventDefault();  
+        alert("هذه صفحة تجريبية!");  
+    });  
+</script>
+
+</body>  
+</html>  
